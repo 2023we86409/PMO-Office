@@ -1,0 +1,4 @@
+Project Goals:
+1.Maintaining centralized inventory.
+2.Track project activities remotely.
+3. Do using Git Hub.
